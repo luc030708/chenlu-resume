@@ -1,332 +1,79 @@
 {
-  "date": "2026-11-10",
-  "updatedAt": "2026-11-10 10:48",
-  "headline": "S16 进入决赛周：BLG 抵达纽约备战 11/15 对阵 GEN，iG 投资人开团 AL 成场外最大圈内瓜；王者荣耀今日更新铺开 KPL 十周年决赛周活动，天猫×金铲铲双11小赛李艺彤夺冠。",
+  "date": "2026-11-16",
+  "updatedAt": "2026-11-16 12:05 北京时间",
+  "headline": "KPL十周年巅峰之夜与成都线下快闪形成赛事、明星、UGC和城市空间联动；阴阳师官宣名创优品三城主题店。",
   "items": [
     {
-      "game": "英雄联盟 S16 全球总决赛·决赛周",
-      "heat": "高",
-      "event": "BLG 3:1 淘汰 T1 后进入决赛周：队伍已抵达纽约（11/10 凌晨 #BLG到纽约了# 在榜），决赛将于北京时间11月15日3:00在布鲁克林巴克莱中心对阵 GEN。赛后内容持续发酵：Bin 称「GEN不如T1」、Doran 称「T1本可以赢」、369 预测 BLG 3:0 GEN，李佳航、张博恒等明星 reaction 助推破圈；T1 出局后 Zeus 重返 T1 的转会传闻再度冲上热搜。",
-      "source": "https://www.sohu.com/a/1098989505_114760",
-      "hotSearchCheckedAt": "2026-11-10 10:48",
-      "hotSearches": [
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#Zeus重返T1转会传闻#（11/10累计上榜356分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261110/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#Faker的格局#（11/10上榜222分钟，11/9上榜171分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261110/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#Doran说T1本可以赢BLG#（11/9累计上榜333分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#Bin说GEN不如T1#（11/9累计上榜251分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#T1不敌BLG后台镜头曝光#（11/9累计上榜225分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#Bin哽咽了#（11/9累计上榜119分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#AI预测BLG夺冠接近五五开#（11/10累计上榜88分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261110/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#李佳航谈Faker输了#（11/9累计上榜85分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#BLG到纽约了#（11/10累计上榜74分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261110/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#369预测BLG三比零GEN#（11/9累计上榜51分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#BLG战胜T1各主播反应#（11/9累计上榜20分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#BLG全员回应晋级S16决赛#（11/9累计上榜20分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#张博恒谈BLG战胜T1#（11/9累计上榜20分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#BLG战胜T1语音曝光#（11/9累计上榜3分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        }
-      ]
+      "game": "王者荣耀", "heat": "高",
+      "event": "2026年度王者荣耀巅峰之夜暨KPL十周年特别庆典于11月15日在成都收官。官方赛事微博持续发布周深尾声表演、KPL十大年度记忆人物及十年荣誉数据，B站同步承接KPL十周年投稿激励；成都大悦城的KPL荣耀之路快闪正在运行。热度判定为高：大型线下庆典、品牌代言人表演、职业选手集体叙事与城市快闪在最近24小时集中释放。",
+      "source": "https://widget.weibo.com/weiboshow/index.php?colors=d6f3f7%2C151f34%2Cffffff%2C0082cb%2C141e2a&dpc=1&fansRow=2&height=0&isFans=0&isTitle=0&isWeibo=1&language=&noborder=0&ptype=1&skin=10&speed=0&uid=6074356560&verifier=4bfd787a&width=0",
+      "officialPosts": [
+        {"platform":"微博","title":"KPL十周年特别庆典尾声表演秀：十年此刻，有我在场","url":"https://widget.weibo.com/weiboshow/index.php?colors=d6f3f7%2C151f34%2Cffffff%2C0082cb%2C141e2a&dpc=1&fansRow=2&height=0&isFans=0&isTitle=0&isWeibo=1&language=&noborder=0&ptype=1&skin=10&speed=0&uid=6074356560&verifier=4bfd787a&width=0","publishedAt":"2026-11-15 22:27","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"B站","title":"KPL十周年激励计划，面向创作者征集内容","url":"https://www.bilibili.com/v/topic/detail/?topic_id=3411","publishedAt":"活动截至2026-11-30 23:59","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"抖音","title":"公开页面未取得可核验的对应官方单帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"不可访问"},
+        {"platform":"小红书","title":"公开页面受登录限制，未取得可核验的对应官方单帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"不可访问"},
+        {"platform":"微信公众号/视频号/TapTap/直播平台","title":"未发现可在开放网页中直接核验的同事件官方原帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"未发现"}
+      ],
+      "offlineActions": [
+        {"title":"2026年度王者荣耀巅峰之夜暨KPL十周年特别庆典","city":"成都","venue":"五粮液文化体育中心综合体育馆","startAt":"2026-11-15","endAt":"2026-11-15","status":"已核验","source":"https://weibo.com/2/detail/comos%3Aniyvkxx1860884"},
+        {"title":"KPL十周年·荣耀之路快闪成都站","city":"成都","venue":"成都大悦城1F夏中庭及潮汐广场","startAt":"2026-11-13","endAt":"2026-12-06","status":"已核验","source":"https://sina.cn/news/detail/5362291233000343.html"}
+      ], "hotSearchCheckedAt": "2026-11-16 12:05 北京时间", "hotSearches": []
     },
     {
-      "game": "LPL 圈内事件：iG 投资人开团 AL「陪练风波」",
-      "heat": "中",
-      "event": "11月9日中午，iG 投资人张浩瀚个人微博开团 AL：称有队伍赛前承诺淘汰后留下陪练、出局次日即返程；AL 经理爱笑晒聊天记录回应「赛前未达成共识」，张浩瀚再补长文总结，双方多轮隔空对线，#iG投资人开团AL# 单日累计在榜超 7 小时，成为 S16 场外最大圈内公关事件（营销视角：俱乐部高层个人账号直接下场，品牌舆情风险外溢）。",
-      "source": "https://post.smzdm.com/p/awwdx454/",
-      "hotSearchCheckedAt": "2026-11-10 10:48",
-      "hotSearches": [
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#iG投资人开团AL#（11/9累计上榜447分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#iG投资人爆料爱笑聊天截图#（11/9累计上榜249分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#iG老板希望BLG给iG复仇#（11/9累计上榜109分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#爱笑回应iG投资人#（11/9累计上榜50分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#iG老板称没人告状是爱笑自己发的#（11/9累计上榜27分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#iG老板开团al#（11/9累计上榜14分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#iG老板力挺TheShy#（11/9累计上榜2分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        }
-      ]
+      "game": "逆水寒手游", "heat": "低",
+      "event": "过去24小时暂无经核验的新营销事件。官网更新页、TapTap官方论坛及可访问公开检索结果未发现新的联动、版本、福利、直播、共创或线下官宣。热度判定为低：没有形成新的可核验传播触点。",
+      "source": "https://h.163.com/news/update/",
+      "officialPosts": [
+        {"platform":"官网","title":"逆水寒手游更新公告列表，本轮未发现最近24小时新公告","url":"https://h.163.com/news/update/","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"TapTap","title":"官方论坛，本轮未发现最近24小时新营销原帖","url":"https://www.taptap.cn/app/191385/topic?type=official","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"微博/抖音/小红书/公众号/B站/视频号/直播平台","title":"部分平台受登录或反爬限制，未取得可核验的新原帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"不可访问"}
+      ],
+      "offlineActions": [{"title":"未发现经核验的新线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}], "hotSearchCheckedAt":"2026-11-16 12:05 北京时间", "hotSearches":[]
     },
     {
-      "game": "王者荣耀（官方版本更新）",
-      "heat": "中",
-      "event": "11月10日 6:00-8:00 全服不停机更新，铺开 KPL 十周年决赛周配套：韩信 KPL 年总纪念秒杀皮肤「逐霄拾梦」11月13日零点 60 点券限时上架（一周后下架、不再直售返场）；11/13-16 精选 KPL 赛事皮肤与全直售英雄限免；11/14 决赛活动送十周年纪念头像框；冠军签名信物礼包同步上架。",
-      "source": "https://pvp.qq.com/m/m201606/newCont.shtml?G_Biz=18&tid=812311",
-      "hotSearchCheckedAt": "2026-11-10 10:48",
-      "hotSearches": [
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#王者韩信KPL秒杀皮肤#（11/9累计上榜1分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        }
-      ]
+      "game": "金铲铲之战", "heat": "低",
+      "event": "过去24小时暂无经核验的新营销事件。可访问的官方公告与公开页面未发现新的版本、皮肤、福利、赛事、达人共创或线下官宣。热度判定为低：当前未出现最近24小时的新传播峰值。",
+      "source": "https://lol.qq.com/tft/",
+      "officialPosts": [
+        {"platform":"官网","title":"金铲铲之战官方页面，本轮未发现最近24小时新营销公告","url":"https://lol.qq.com/tft/","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"微博/抖音/小红书/公众号/B站/TapTap/视频号/直播平台","title":"部分平台受登录或反爬限制，未取得可核验的新原帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"不可访问"}
+      ],
+      "offlineActions": [{"title":"未发现经核验的新线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}], "hotSearchCheckedAt":"2026-11-16 12:05 北京时间", "hotSearches":[]
     },
     {
-      "game": "金铲铲之战 × 天猫双11",
-      "heat": "中",
-      "event": "天猫双11「金铲铲小赛」落地（11/9 颁出冠军）：李艺彤夺冠并佩戴「天猫·超会玩金铲铲脑力拉满冠军」绶带，赛事融合「谁是卧底」综艺玩法并预告直播间承接，是电商平台×自走棋品类的双11联动营销样本。",
-      "source": "https://www.sina.cn/news/detail/5363377431910215.html",
-      "hotSearchCheckedAt": "2026-11-10 10:48",
-      "hotSearches": [
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#李艺彤拿下天猫金铲铲小赛冠军#（11/9累计上榜75分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        }
-      ]
+      "game": "三国杀手游", "heat": "低",
+      "event": "过去24小时暂无经核验的新营销事件。检索发现11月15日开启的三国杀OL祈福概率公示，但其产品主体并非三国杀手游，因此未作为手游新事件收录。热度判定为低：手游官方开放页面未出现新的可核验营销动作。",
+      "source": "https://www.sanguosha.cn/",
+      "officialPosts": [
+        {"platform":"官网","title":"三国杀手游官方网站，本轮未发现最近24小时新营销公告","url":"https://www.sanguosha.cn/","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"微博/抖音/小红书/公众号/B站/TapTap/视频号/直播平台","title":"部分平台受登录或反爬限制，未取得可核验的新原帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"不可访问"}
+      ],
+      "offlineActions": [{"title":"未发现经核验的新线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}], "hotSearchCheckedAt":"2026-11-16 12:05 北京时间", "hotSearches":[]
     },
     {
-      "game": "王者荣耀 KPL 年度总决赛·决赛周",
-      "heat": "中",
-      "event": "11月14日17:30 成都凤凰山 JDG vs WB「京城德比」进入倒计时；选手直播整活热度不减（九尾与 Gemini 互动双词条合计在榜超 600 分钟），TTG 萝卜道歉、左航穿 JDG 队服等周边话题持续发酵。",
-      "source": "https://www.sina.cn/news/detail/5363140499868319.html",
-      "hotSearchCheckedAt": "2026-11-10 10:48",
-      "hotSearches": [
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#九尾问Gemini刷什么下播#（11/9累计上榜342分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#九尾说Gemini墨迹#（11/9累计上榜265分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#TTG萝卜道歉#（11/9累计上榜74分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#WB和JDG会师凤凰山#（11/9累计上榜52分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#WB凤凰山见#（11/9累计上榜36分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#暖阳说JDG你给我等着#（11/9累计上榜30分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        },
-        {
-          "platform": "微博",
-          "board": "微博热搜（zhaoyizhe历史存档）",
-          "rank": null,
-          "keyword": "#左航穿JDG队服#（11/9累计上榜5分钟）",
-          "foundAt": "2026-11-10 10:48",
-          "screenshot": "",
-          "source": "https://weibo.zhaoyizhe.com/date/20261109/"
-        }
-      ]
+      "game": "阴阳师", "heat": "中",
+      "event": "官方于11月15日14:00官宣与名创优品联动第二弹：11月20日至12月19日在上海、广州、成都开设联名主题店，并于11月22日在成都MINISOLAND东郊记忆店安排一日店长活动。热度判定为中：三城零售场景与角色内容联动明确，但活动尚处预热期。",
+      "source": "https://www.sina.cn/media/5896401674",
+      "officialPosts": [
+        {"platform":"微博","title":"阴阳师×名创优品联动第二弹官宣","url":"https://www.sina.cn/media/5896401674","publishedAt":"2026-11-15 14:00","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"抖音/小红书/B站/公众号/TapTap/视频号","title":"公开检索未取得可核验的同事件官方单帖","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"未发现"}
+      ],
+      "offlineActions": [
+        {"title":"阴阳师×名创优品三城联名主题店","city":"上海、广州、成都","venue":"官方附图所列联名门店","startAt":"2026-11-20","endAt":"2026-12-19","status":"已核验","source":"https://www.sina.cn/media/5896401674"},
+        {"title":"联动一日店长活动","city":"成都","venue":"MINISOLAND东郊记忆店","startAt":"2026-11-22","endAt":"2026-11-22","status":"已核验","source":"https://www.sina.cn/media/5896401674"}
+      ], "hotSearchCheckedAt":"2026-11-16 12:05 北京时间", "hotSearches":[]
     },
     {
-      "game": "逆水寒手游",
-      "heat": "低",
-      "event": "4.2.1 版本（10/30 上线）莫奈艺术家企划持续；明日（11/11）星夜主题时装「天衡司律/星衡神谕」限时折扣上架；12 人团本【祈梦月见岭·诡梦】11/20 开放。今日无新公告。",
-      "source": "https://h.163.com/news/update/20261029/37232_1318136.html",
-      "hotSearchCheckedAt": "2026-11-10 10:48",
-      "hotSearches": []
+      "game": "QQ炫舞", "heat": "中",
+      "event": "官方在11月15日持续预热并于19:00开启炫舞family年度盛典，以三端策划面对面、2027版本爆料、直播抽奖和跨界品牌奖品组合拉动观看。热度判定为中：直播节点明确、福利密集，但公开页面未见可核验的线下会场信息。",
+      "source": "https://www.sina.cn/media/5631573562",
+      "officialPosts": [
+        {"platform":"微博","title":"炫舞family年度盛典开播预告","url":"https://www.sina.cn/media/5631573562","publishedAt":"2026-11-15 16:15","foundAt":"2026-11-16 12:05 北京时间","status":"已核验"},
+        {"platform":"抖音/小红书/B站/公众号/TapTap/视频号/直播平台","title":"未取得可直接核验的同事件官方单帖链接","url":"","publishedAt":"","foundAt":"2026-11-16 12:05 北京时间","status":"不可访问"}
+      ],
+      "offlineActions": [{"title":"未发现经核验的线下会场或门店动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}], "hotSearchCheckedAt":"2026-11-16 12:05 北京时间", "hotSearches":[]
     }
   ],
-  "trend": "赛事热度从「赛果爆发」转入「决赛周续航」：S16 赛后采访、语音、后台镜头与明星 reaction 接力贡献热搜，11/9 全天游戏相关词条超 60 个；iG-AL 陪练风波显示俱乐部高层个人账号下场的公关风险正在外溢。营销侧，王者荣耀 KPL 十周年决赛周与天猫×金铲铲双11联动是本周非 S16 的两大官方动作。",
-  "action": "明日盯盘：① 11/13 韩信秒杀皮肤上架+KPL 皮肤限免开启，盯销售与口碑舆情；② 11/14 17:30 KPL 总决赛 JDG vs WB、11/15 3:00 S16 决赛 GEN vs BLG 双赛倒计时物料；③ iG-AL 风波是否有官方/联盟后续回应；④ 逆水寒 11/11 星夜时装上架；⑤ 持续扫 B站/抖音 BLG 二创爆款（语音、后台镜头类内容已在起量）。"
+  "trend": "头部游戏正在把周年与版本节点拆成“线下庆典/门店快闪＋明星或选手内容＋UGC激励＋直播福利”的多触点组合，城市商业空间成为承接玩家情绪与周边转化的重要场景。",
+  "action": "立即复盘KPL成都案例的线上线下链路：用现场高情绪切片导流同城快闪，再以UGC激励延长内容尾波，并为11月17日王者全球英雄派对预留实时内容响应。"
 }
