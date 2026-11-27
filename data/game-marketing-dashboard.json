@@ -1,96 +1,179 @@
 {
-  "date": "2026-11-24",
-  "updatedAt": "2026-11-24 17:59 北京时间",
-  "headline": "金铲铲以音乐团体羁绊预热12月3日新赛季，三国杀连续释出魔曹植互动剧情；火影忍者手游官宣11周年版本与免费S忍。",
+  "date": "2026-11-27",
+  "updatedAt": "2026-11-27T11:24:56+08:00",
+  "headline": "逆水寒出货节上线，金铲铲以观看任务预热离子火花商品",
   "items": [
     {
       "game": "逆水寒手游",
-      "heat": "低",
-      "event": "过去24小时未发现经可靠来源确认的新营销事件。官网、TapTap及可访问的公开官方社区未见新的联动、版本角色、福利、直播、UGC或线下官宣。热度判定为低：没有形成新的可核验传播触点。事实：12月4日霸王茶姬联动预告发布早于本统计窗，不纳入今日新增；推断：临近上线时可能再次升温。",
-      "source": "https://h.163.com/news/update/",
+      "heat": "高",
+      "event": "4.2.2出货节进入上线阶段：摆摊换时装、登录福利与霸王茶姬联动任务同步承接。高为活动规模评级，不代表全网热搜。",
+      "source": "https://www.taptap.cn/moment/875101625629278266",
       "officialPosts": [
-        {"platform":"官网","title":"更新公告列表，本轮未发现最近24小时新营销公告","url":"https://h.163.com/news/update/","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"TapTap","title":"官方论坛，本轮未发现最近24小时新营销原帖","url":"https://www.taptap.cn/app/191385/topic?type=official","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"微博/B站","title":"未发现可直接核验的最近24小时官方单帖","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"未发现"},
-        {"platform":"抖音/小红书/公众号/视频号/直播平台","title":"公开页面受登录或反爬限制","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"}
+        {
+          "platform": "TapTap",
+          "title": "4.2.2版本更新公告",
+          "url": "https://www.taptap.cn/moment/875101625629278266",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "微博",
+          "title": "出货节首轮预告（早于本期）",
+          "url": "https://www.sina.cn/news/detail/5364884151993506.html",
+          "publishedAt": "2026-11-13 20:05",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "抖音",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "视频号",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "直播平台",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        }
       ],
-      "offlineActions": [{"title":"未发现经核验的新增线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}],
-      "hotSearchCheckedAt": "2026-11-24 17:59 北京时间",
-      "hotSearches": []
-    },
-    {
-      "game": "王者荣耀",
-      "heat": "低",
-      "event": "过去24小时未发现经核验的新营销官宣。KPL十周年成都荣耀之路快闪仍在进行，但其官宣早于本统计窗，不作为今日新增。热度判定为低：当前以存量活动承接为主，未出现新的版本、皮肤、福利或线下节点。未使用普通搜索结果充当热榜。",
-      "source": "https://pvp.qq.com/web201605/news.shtml",
-      "officialPosts": [
-        {"platform":"官网","title":"官方资讯页，本轮未发现最近24小时新营销公告","url":"https://pvp.qq.com/web201605/news.shtml","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"TapTap","title":"官方论坛，本轮未发现最近24小时新营销原帖","url":"https://www.taptap.cn/app/2301/topic?type=official","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"微博/B站","title":"未发现可直接核验的最近24小时官方单帖","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"未发现"},
-        {"platform":"抖音/小红书/公众号/视频号/直播平台","title":"公开页面受登录或反爬限制","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"}
+      "offlineActions": [
+        {
+          "title": "霸王茶姬联动主题门店打卡（此前预告）",
+          "city": "多城，名单待核",
+          "venue": "28家联动主题门店",
+          "startAt": "2026-12-04（联动开始）",
+          "endAt": "",
+          "status": "已核验",
+          "source": "https://www.taptap.cn/moment/873947358411361456"
+        }
       ],
-      "offlineActions": [{"title":"KPL十周年·荣耀之路快闪成都站持续运行（非今日新增）","city":"成都","venue":"成都大悦城1F夏中庭及潮汐广场","startAt":"2026-11-13","endAt":"2026-12-06","status":"已核验","source":"https://www.titan24.com/publish/app/data/2026/11/17/703335/os_news.html"}],
-      "hotSearchCheckedAt": "2026-11-24 17:59 北京时间",
+      "hotSearchCheckedAt": "2026-11-27T11:24:56+08:00",
       "hotSearches": []
     },
     {
       "game": "金铲铲之战",
-      "heat": "高",
-      "event": "官方于11月23日11:47发布全新赛季《棱彩音乐盛典》羁绊介绍，确认12月3日移动端与PC端Beta双端互通上线，K/DA、心之钢、真实伤害等音乐团体集中登场，并引入A/B面、混音台与国风绘卷机制。热度判定为高：新赛季、跨端能力与多个高认知音乐IP在同一节点集中释放。推断：后续一周将进入弈子、商品和阵容教学的密集预热期。",
-      "source": "https://game.xiaomi.com/viewpoint/1378636978_1795405623453_100",
-      "officialPosts": [
-        {"platform":"小米游戏中心官方号","title":"全新赛季《棱彩音乐盛典》即将来袭！羁绊介绍一同奉上","url":"https://game.xiaomi.com/viewpoint/1378636978_1795405623453_100","publishedAt":"2026-11-23 11:47","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"微博/B站/TapTap","title":"未取得同事件可直接核验的官方单帖URL","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"未发现"},
-        {"platform":"抖音/小红书/公众号/视频号/直播平台","title":"公开页面受登录或反爬限制","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"}
-      ],
-      "offlineActions": [{"title":"未发现经核验的《棱彩音乐盛典》新增线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}],
-      "hotSearchCheckedAt": "2026-11-24 17:59 北京时间",
-      "hotSearches": []
-    },
-    {
-      "game": "三国杀手游",
       "heat": "中",
-      "event": "三国杀移动版官方B站账号在最近10小时连续发布魔曹植实战爆料、互动剧情上线与玩法演示，并预告福利季半价投票；官网同时发布11月24日停服维护公告。热度判定为中：角色内容以短视频连发形成阶段性预热，但公开页面未发现同步线下动作。限制：开放网页未返回每条视频的稳定原帖URL，因此不伪造链接。",
-      "source": "https://www.sanguosha.cn/?source=wx",
+      "event": "离子火花发布路透观看福利，12月3日接续小小英雄与双形态竞技场上新。中：有明确任务与商品节点，传播规模未核实。",
+      "source": "https://www.taptap.cn/moment/875084601217779876",
       "officialPosts": [
-        {"platform":"官网","title":"11月24日服务器停服维护公告","url":"https://www.sanguosha.cn/?source=wx","publishedAt":"2026-11-23","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"B站","title":"魔曹植实战爆料、互动剧情上线与玩法演示连续发布；稳定单帖URL未能从开放页取得","url":"","publishedAt":"2026-11-24（约08:00—15:00）","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"},
-        {"platform":"微博/TapTap","title":"未发现对应事件可直接核验的官方单帖","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"未发现"},
-        {"platform":"抖音/小红书/公众号/视频号/直播平台","title":"公开页面受登录或反爬限制","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"}
+        {
+          "platform": "TapTap",
+          "title": "离子火花集结登场，火花见证、路透福利等活动现已开启",
+          "url": "https://www.taptap.cn/moment/875084601217779876",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "微博",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "抖音",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "视频号",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "直播平台",
+          "title": "本轮未取得可核验单帖",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-11-27T11:24:56+08:00",
+          "status": "未发现"
+        }
       ],
-      "offlineActions": [{"title":"未发现经核验的魔曹植相关线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}],
-      "hotSearchCheckedAt": "2026-11-24 17:59 北京时间",
-      "hotSearches": []
-    },
-    {
-      "game": "火影忍者手游",
-      "heat": "高",
-      "event": "官方微博于11月24日11:07官宣11周年庆将于12月4日开启：2027年1月高招S忍漩涡鸣人“阳之力”登场，周年S忍旗木卡卡西·宇智波带土参与活动免费领取，并配套3000限时点券、限时商店和原创A忍兑换。热度判定为高：周年节点、头部角色、免费高稀有度忍者与大额福利同时释出。推断：周年传播将进入角色拆解、福利清单和达人试玩阶段。",
-      "source": "https://sina.cn/media/5508389684",
-      "officialPosts": [
-        {"platform":"微博","title":"火影忍者手游11周年庆12月4日开启官宣","url":"https://sina.cn/media/5508389684","publishedAt":"2026-11-24 11:07","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"B站/TapTap","title":"未发现可直接核验的同事件官方单帖","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"未发现"},
-        {"platform":"抖音/小红书/公众号/视频号/直播平台","title":"公开页面受登录或反爬限制","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"}
+      "offlineActions": [
+        {
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
+        }
       ],
-      "offlineActions": [{"title":"未发现经核验的11周年庆新增线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}],
-      "hotSearchCheckedAt": "2026-11-24 17:59 北京时间",
-      "hotSearches": []
-    },
-    {
-      "game": "英雄联盟手游",
-      "heat": "中",
-      "event": "官方社区于11月23日13:22官宣与职业选手JackeyLove合作推出“终末锋芒 德莱文”，11月25日上线；同批上新大红按钮卡萨丁与鸡飞蛋打格雷福斯，并用60点券限时折扣拉动转化。热度判定为中：明星选手资产与皮肤上新结合明确，但暂未发现配套线下场景。",
-      "source": "https://community-cn.honor.com/cngm/game/topicdetail/topicid-3765250476605441",
-      "officialPosts": [
-        {"platform":"官方社区","title":"终末锋芒 德莱文11月25日正式上线","url":"https://community-cn.honor.com/cngm/game/topicdetail/topicid-3765250476605441","publishedAt":"2026-11-23 13:22","foundAt":"2026-11-24 17:59 北京时间","status":"已核验"},
-        {"platform":"微博/B站/TapTap","title":"未取得同事件可直接核验的官方单帖URL","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"未发现"},
-        {"platform":"抖音/小红书/公众号/视频号/直播平台","title":"公开页面受登录或反爬限制","url":"","publishedAt":"","foundAt":"2026-11-24 17:59 北京时间","status":"不可访问"}
-      ],
-      "offlineActions": [{"title":"未发现经核验的JackeyLove联动皮肤线下动作","city":"","venue":"","startAt":"","endAt":"","status":"未发现","source":""}],
-      "hotSearchCheckedAt": "2026-11-24 17:59 北京时间",
+      "hotSearchCheckedAt": "2026-11-27T11:24:56+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "本轮热点呈现两条路径：一是用周年免费高价值内容集中制造回流理由，二是以新赛季机制与高认知音乐/电竞资产提前九至十天分层预热。线下动作在最近24小时的新增供给偏弱，重点项目多处于存量快闪承接或尚未官宣阶段。未来7天关注11月25日英雄联盟手游联动皮肤上线、11月27日前后逆水寒版本节点、12月3日金铲铲新赛季及12月4日火影手游周年与逆水寒茶饮联动。",
-  "action": "1）金铲铲围绕K/DA、心之钢和国风绘卷分别制作三套受众话术，并提前释放阵容教学模板；2）三国杀将互动剧情拆成玩家选择题和结局UGC，补齐可分享的站外短链；3）火影周年尽快公布线下观赛、主题店或高校节点，把免费S忍与3000点券从福利信息升级为可打卡事件。"
+  "trend": "王者荣耀：本轮未核实新的营销原帖；洲际赛为既有赛程。三国杀移动版：官方社区可见魔曹植和福利季线索，但未核实本统计窗内新增原帖，不入表。微博、抖音、小红书均未获得可用榜单排名证据。",
+  "action": "1. 分别追踪游戏代币任务、兑换和门店核销。2. 分开衡量路透观看任务和商品转化。3. 补查赛事与福利季官方原帖后再判断新增热度。"
 }
