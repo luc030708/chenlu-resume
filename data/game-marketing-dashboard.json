@@ -1,103 +1,94 @@
 {
-  "date": "2026-11-29",
-  "updatedAt": "2026-11-29T12:01:38+08:00",
-  "headline": "电竞粤超在深圳决出王者荣耀项目冠军，赛事与商圈嘉年华同步落地",
+  "date": "2026-12-03",
+  "updatedAt": "2026-12-03T10:35:06+08:00",
+  "headline": "金铲铲新赛季双端上线，以首胜晒图推动玩家共创",
   "items": [
     {
-      "game": "王者荣耀",
+      "game": "金铲铲之战",
       "heat": "中",
-      "event": "11月28日晚，广州星光电竞夺得电竞粤超王者荣耀项目冠军。赛事进入收官阶段；配套商圈大屏、水友赛及嘉宾互动面向本地玩家。中热度依据为多家现场报道和跨场地活动，未取得榜单或曝光量证据。",
-      "source": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkaiwwm0142010.shtml",
+      "event": "棱彩音乐盛典移动端与PC Beta同日上线。面向回流及新玩家，TapTap首胜截图与阵容分享活动将新赛季体验转化为社区内容。中热度依据为双渠道官宣和明确参与机制，未取得热榜证据。",
+      "source": "https://www.taptap.cn/moment/877221980984574062",
       "officialPosts": [
         {
-          "platform": "微博",
-          "title": "暂未核验该场赛事的官方单帖",
-          "url": "",
+          "platform": "TapTap",
+          "title": "棱彩开铲季首胜活动",
+          "url": "https://www.taptap.cn/moment/877221980984574062",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
-          "status": "未发现"
+          "foundAt": "2026-12-03T10:35:06+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "微博",
+          "title": "赛季双端上线预告",
+          "url": "https://www.sina.cn/news/detail/5371765668712093.html",
+          "publishedAt": "2026-12-02 19:50",
+          "foundAt": "2026-12-03T10:35:06+08:00",
+          "status": "已核验"
         },
         {
           "platform": "抖音",
-          "title": "暂未核验该场赛事的官方单帖",
+          "title": "未取得可核验原帖",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
+          "foundAt": "2026-12-03T10:35:06+08:00",
           "status": "未发现"
         },
         {
           "platform": "小红书",
-          "title": "暂未核验该场赛事的官方单帖",
+          "title": "未取得可核验原帖",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
+          "foundAt": "2026-12-03T10:35:06+08:00",
           "status": "未发现"
         },
         {
           "platform": "B站",
-          "title": "暂未核验该场赛事的官方单帖",
+          "title": "未取得可核验原帖",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
+          "foundAt": "2026-12-03T10:35:06+08:00",
           "status": "未发现"
         },
         {
           "platform": "微信公众号",
-          "title": "暂未核验该场赛事的官方单帖",
+          "title": "未取得可核验原帖",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "TapTap",
-          "title": "暂未核验该场赛事的官方单帖",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
+          "foundAt": "2026-12-03T10:35:06+08:00",
           "status": "未发现"
         },
         {
           "platform": "视频号",
-          "title": "暂未核验该场赛事的官方单帖",
+          "title": "未取得可核验原帖",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
+          "foundAt": "2026-12-03T10:35:06+08:00",
           "status": "未发现"
         },
         {
           "platform": "直播平台",
-          "title": "暂未核验该场赛事的官方单帖",
+          "title": "未取得可核验原帖",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-11-29T12:01:38+08:00",
+          "foundAt": "2026-12-03T10:35:06+08:00",
           "status": "未发现"
         }
       ],
       "offlineActions": [
         {
-          "title": "电竞粤超总决赛暨湾区电竞嘉年华",
-          "city": "深圳",
-          "venue": "南山文体中心",
-          "startAt": "2026-11-28",
-          "endAt": "2026-11-29",
+          "title": "棱彩制作人派对（此前官宣）",
+          "city": "上海",
+          "venue": "具体场馆未核实",
+          "startAt": "2026-12-06",
+          "endAt": "2026-12-06",
           "status": "已核验",
-          "source": "https://finance.sina.com.cn/jjxw/2026-11-29/doc-inkaiwwm0142010.shtml"
-        },
-        {
-          "title": "商圈分会场水友赛与赛事大屏",
-          "city": "深圳",
-          "venue": "南山海岸城",
-          "startAt": "2026-11-28",
-          "endAt": "2026-11-29",
-          "status": "已核验",
-          "source": "https://kandian.sina.cn/article_2131593523_7f0d893302001qq38.html?from=local"
+          "source": "https://www.sina.cn/news/detail/5370172747809296.html"
         }
       ],
-      "hotSearchCheckedAt": "2026-11-29T12:01:38+08:00",
+      "hotSearchCheckedAt": "2026-12-03T10:35:06+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "逆水寒登录福利、三国杀赛末福利为既有公告节点；金铲铲PC预下载自11月27日开始，不重计。12月3日关注金铲铲PC Beta，12月4日关注逆水寒茶饮联动。",
-  "action": "分别统计主会场与商圈分会场参与；追踪预下载到首登转化；区分联动游戏内领取与门店核销。"
+  "trend": "王者荣耀世界S2、逆水寒霸王茶姬12月4日兑换为已公告节点。三国杀移动版未核实窗口内新增。公开热榜未取得可用排名。",
+  "action": "分别追踪双端首登、首胜发帖率和上海活动到场转化。"
 }
