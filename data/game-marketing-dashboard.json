@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-17",
-  "updatedAt": "2026-12-17T20:20:06+08:00",
-  "headline": "王者荣耀以碎片福利促活，异人之下以代言人和多端首发触达国漫受众",
+  "date": "2026-12-19",
+  "updatedAt": "2026-12-19T10:30:29+08:00",
+  "headline": "三国杀移动版开启冬至签到与节日赠礼",
   "items": [
     {
-      "game": "王者荣耀",
+      "game": "三国杀手游",
       "heat": "低",
-      "event": "12月17日正式服开启皮肤碎片补给站，登录及对局最多获15枚，属存量活跃运营；未核实扩散量。",
-      "source": "https://www.taptap.cn/moment/882374813966927471",
+      "event": "12月18日发布冬至活动，19日至25日以每日登录礼促活，22日另发一次性节日赠礼。面向存量玩家；低热度依据为目前只核实官网宣发，未取得传播规模证据。可借鉴：把节日当天的赠礼与连续签到分开设置。",
+      "source": "https://www.sanguosha.cn/pc/news-detail-2456.html",
       "officialPosts": [
         {
-          "platform": "TapTap",
-          "title": "12月17日版本更新公告",
-          "url": "https://www.taptap.cn/moment/882374813966927471",
-          "publishedAt": "",
-          "foundAt": "2026-12-17T20:20:06+08:00",
+          "platform": "官网",
+          "title": "12月19日冬至活动",
+          "url": "https://www.sanguosha.cn/pc/news-detail-2456.html",
+          "publishedAt": "2026-12-18T17:30:00+08:00",
+          "foundAt": "2026-12-19T10:30:29+08:00",
           "status": "已核验"
         }
       ],
@@ -29,39 +29,10 @@
           "source": ""
         }
       ],
-      "hotSearchCheckedAt": "2026-12-17T20:20:06+08:00",
-      "hotSearches": []
-    },
-    {
-      "game": "异人之下",
-      "heat": "中",
-      "event": "12月17日多端上线，官宣由彭于晏担任代言人；以预下载承接首发，面向国漫粉丝和动作玩家。中热度依据为代言人与多端发布，不代表微博等平台上榜。",
-      "source": "https://www.taptap.cn/moment/882543963456670006",
-      "officialPosts": [
-        {
-          "platform": "TapTap",
-          "title": "全平台正式上线",
-          "url": "https://www.taptap.cn/moment/882543963456670006",
-          "publishedAt": "",
-          "foundAt": "2026-12-17T20:20:06+08:00",
-          "status": "已核验"
-        }
-      ],
-      "offlineActions": [
-        {
-          "title": "未发现经核验的线下动作",
-          "city": "",
-          "venue": "",
-          "startAt": "",
-          "endAt": "",
-          "status": "未发现",
-          "source": ""
-        }
-      ],
-      "hotSearchCheckedAt": "2026-12-17T20:20:06+08:00",
+      "hotSearchCheckedAt": "2026-12-19T10:30:29+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "逆水寒、金铲铲、三国杀移动版本轮未核实可入表新增，不代表渠道没有更新。微博、抖音、小红书未取得可录入的排名证据。",
-  "action": "跟踪登录到对局的转化；分开观察预下载与首日激活；重点补查官方社媒和线下场馆公告。"
+  "trend": "逆水寒、王者荣耀、金铲铲本轮未核实可入表的新增，不代表无更新。12月22日关注三国杀冬至赠礼。",
+  "action": "区分每日签到和节日当天回流；跟踪领取后的对局转化；继续补查社媒原帖与传播信号。"
 }
