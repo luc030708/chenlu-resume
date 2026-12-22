@@ -1,8 +1,248 @@
 {
-  "date": "2026-12-21",
-  "updatedAt": "2026-12-21T10:34:57+08:00",
-  "headline": "本轮未核实符合24小时收录标准的新营销事件",
-  "items": [],
-  "trend": "近期观察：永劫无间12月21日金劫宝之夜、剑网3道诡异仙联动外装均为此前官宣节点；三国杀移动版12月22日冬至赠礼延续既有活动。四款重点游戏公开检索未核实可入表新增，不代表各渠道无更新。微博、小红书榜页无法获取，抖音榜页未返回可读排名。",
-  "action": "补查官方原帖与赛事赛后数据；分别跟踪创作者盛典与联动外装的传播；区分预告、上线和可验证的热度变化。"
+  "date": "2026-12-22",
+  "updatedAt": "2026-12-22T10:31:49+08:00",
+  "headline": "剑网3三方联动上线；王者S46抢先服更新，三国杀手游开放维护补偿",
+  "items": [
+    {
+      "game": "王者荣耀",
+      "heat": "中",
+      "event": "S46「八方大吉」抢先服更新；新英雄伏鹤先行体验。面向抢先服与版本关注玩家；有公告转载和社区讨论，未核到官方原帖或热榜。可借鉴：用新英雄讲清版本变化，区分抢先服与正式服。",
+      "source": "https://www.gaoshouyou.com/zhuanqu/1008653.html",
+      "officialPosts": [
+        {
+          "platform": "微博",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "不可访问"
+        },
+        {
+          "platform": "抖音",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "TapTap",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "视频号/直播平台",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        }
+      ],
+      "offlineActions": [
+        {
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
+        }
+      ],
+      "hotSearchCheckedAt": "2026-12-22T10:31:49+08:00",
+      "hotSearches": []
+    },
+    {
+      "game": "三国杀手游",
+      "heat": "低",
+      "event": "12月21日官网公告：维护补偿于12月22日至27日开放，符合等级与版本条件的玩家限领一次。面向现有玩家，属维护后回流动作，不是此前公布的冬至赠礼；暂仅核到官网。可借鉴：把领取条件和期限写在同一处。",
+      "source": "https://www.sanguosha.cn/pc/news-detail-2457.html",
+      "officialPosts": [
+        {
+          "platform": "微博",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "不可访问"
+        },
+        {
+          "platform": "抖音",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "TapTap",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "视频号/直播平台",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "官网",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "已核验",
+          "title": "12月22日服务器停服维护公告",
+          "url": "https://www.sanguosha.cn/pc/news-detail-2457.html",
+          "publishedAt": "2026-12-21T18:00:00+08:00"
+        }
+      ],
+      "offlineActions": [
+        {
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
+        }
+      ],
+      "hotSearchCheckedAt": "2026-12-22T10:31:49+08:00",
+      "hotSearches": []
+    },
+    {
+      "game": "剑网3",
+      "heat": "中",
+      "event": "《道诡异仙》×《火旺》联动已上线：以签到家园皮肤、联动玩法、外装和创作激励覆盖IP粉丝与老玩家。TapTap官方原帖与抖音玩家攻略互证上线和UGC扩散，未核到榜单排名。可借鉴：用免费奖励降低门槛，让玩法本身成为攻略素材。",
+      "source": "https://www.taptap.cn/moment/884071321086987273",
+      "officialPosts": [
+        {
+          "platform": "微博",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "不可访问"
+        },
+        {
+          "platform": "抖音",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "TapTap",
+          "title": "欢迎来到诡网3！三方联动已开启",
+          "url": "https://www.taptap.cn/moment/884071321086987273",
+          "publishedAt": "2026-12-21",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "视频号/直播平台",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-22T10:31:49+08:00",
+          "status": "未发现"
+        }
+      ],
+      "offlineActions": [
+        {
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
+        }
+      ],
+      "hotSearchCheckedAt": "2026-12-22T10:31:49+08:00",
+      "hotSearches": []
+    }
+  ],
+  "trend": "逆水寒、金铲铲之战：公开检索未核实符合条件的新事件，不代表各渠道无更新。12月25日关注逆水寒虚拟演唱会（此前官宣）。微博、小红书未取得可核验排名；抖音公开榜未返回可读排名。",
+  "action": "复核S46正式服官宣及日期；跟踪剑网3联动攻略与二创的增量；观察逆水寒演唱会的开播、回放和二创表现。"
 }
