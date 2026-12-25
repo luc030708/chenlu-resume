@@ -1,36 +1,52 @@
 {
-  "date": "2026-12-23",
-  "updatedAt": "2026-12-23T10:31:10+08:00",
-  "headline": "王者K甲发售票预热视频；鸣潮4.0上线，星铁公布绝区零联动卡池",
+  "date": "2026-12-25",
+  "updatedAt": "2026-12-25T10:35:27+08:00",
+  "headline": "逆水寒公布跨年演唱会参与福利；金铲铲商城折扣开启，燕云周年预热压轴",
   "items": [
     {
-      "game": "王者荣耀 · K甲",
+      "game": "逆水寒手游",
       "heat": "中",
-      "event": "12月22日11:13赛事官号发布九江浔阳售票预热视频。首周票12月23日12:00开售，设0元票；1月2日至3日有开赛主题日。面向赛事粉丝与本地观众；有官号视频和社区讨论，未核到榜单。可借鉴：短视频先讲场馆和观赛门槛，再把流量导向票务。",
-      "source": "https://www.sina.cn/news/detail/5378511359706960.html",
+      "event": "4.2.3正式公告发布，12月25日虚拟演唱会与洛天依联动；入场参与可领限定外观，另设搭子共享换装。官方TapTap集中披露细则，抖音有官方前期物料及玩家讨论；本期无核验热榜。玩法让粉丝由观看转为组队和共演。",
+      "source": "https://www.taptap.cn/moment/885246056588120059",
       "officialPosts": [
         {
-          "platform": "微博",
-          "title": "K甲春季赛售票规则（此前发布）",
-          "url": "https://www.sina.cn/news/detail/5378511359706960.html",
-          "publishedAt": "2026-12-21",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "platform": "TapTap",
+          "title": "4.2.3版本更新公告",
+          "url": "https://www.taptap.cn/moment/885246056588120059",
+          "publishedAt": "2026-12-24",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "TapTap",
+          "title": "洛天依外观与联动玩法",
+          "url": "https://www.taptap.cn/moment/885190173262873393",
+          "publishedAt": "2026-12-24",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "已核验"
         },
         {
           "platform": "抖音",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
+          "title": "虚拟演唱会定档（前期预告）",
+          "url": "https://jingxuan.douyin.com/m/video/7718079844860300594",
+          "publishedAt": "2026-12-12",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "微博",
+          "title": "演唱会节目单（前期预告）",
+          "url": "https://sina.cn/news/detail/5375091275732257.html",
+          "publishedAt": "2026-12-12",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
         },
         {
           "platform": "小红书",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -38,7 +54,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -46,15 +62,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "TapTap",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -62,84 +70,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        }
-      ],
-      "offlineActions": [
-        {
-          "title": "K甲春季赛开赛主题日",
-          "city": "九江",
-          "venue": "浔阳区大中路历史文化街区剧场",
-          "startAt": "2027-01-02",
-          "endAt": "2027-01-03",
-          "status": "已核验",
-          "source": "https://www.sina.cn/news/detail/5378511359706960.html"
-        }
-      ],
-      "hotSearchCheckedAt": "2026-12-23T10:31:10+08:00",
-      "hotSearches": []
-    },
-    {
-      "game": "鸣潮",
-      "heat": "中",
-      "event": "4.0「归于暮乡的旧痂」12月22日上线，TapTap发版本说明，并以登录赠礼和多平台活动吸引回流玩家。中热度依据为官方社区与外部报道可互证；无公开热榜排名。可借鉴：把版本卖点与回流玩家第一步操作放在一起。",
-      "source": "https://www.taptap.cn/moment/884388036517824123",
-      "officialPosts": [
-        {
-          "platform": "TapTap",
-          "title": "「归于暮乡的旧痂」4.0版本内容说明",
-          "url": "https://www.taptap.cn/moment/884388036517824123",
-          "publishedAt": "2026-12-22",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "微博",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "抖音",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "小红书",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "B站",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "微信公众号",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "视频号/直播平台",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         }
       ],
@@ -154,45 +85,37 @@
           "source": ""
         }
       ],
-      "hotSearchCheckedAt": "2026-12-23T10:31:10+08:00",
+      "hotSearchCheckedAt": "2026-12-25T10:35:27+08:00",
       "hotSearches": []
     },
     {
-      "game": "崩坏：星穹铁道 × 绝区零",
-      "heat": "中",
-      "event": "4.8首期跃迁规则公布，艾莲、耀嘉音纳入联动限定；活动从12月23日维护结束后开始，并非上午10:30已开服。面向双游玩家；TapTap和米游社官帖均可核，上海联动展有玩家打卡内容；无热榜证据。可借鉴：线下投票先预热，版本公告再承接角色兴趣。",
-      "source": "https://www.taptap.cn/moment/884132350106010229",
+      "game": "金铲铲之战",
+      "heat": "低",
+      "event": "按官方19.2d公告，12月25日零点商城两款商品开启限时首周折扣；12月28日全民巅峰赛为后续节点。面向现有弈士及收藏玩家。微博与TapTap官帖相互印证，暂无可核传播增量。可借鉴：商城折扣与竞技报名分设提醒。",
+      "source": "https://weibo.com/ttarticle/p/show?id=2309405379363272523837",
       "officialPosts": [
         {
-          "platform": "TapTap",
-          "title": "4.8版本活动跃迁（其一）",
-          "url": "https://www.taptap.cn/moment/884132350106010229",
-          "publishedAt": "2026-12-22",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "米游社",
-          "title": "4.8版本活动跃迁（其一）",
-          "url": "https://www.miyoushe.com/wd/article/80452264",
-          "publishedAt": "2026-12-22",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "已核验"
-        },
-        {
           "platform": "微博",
-          "title": "",
-          "url": "",
+          "title": "19.2d版本更新公告",
+          "url": "https://weibo.com/ttarticle/p/show?id=2309405379363272523837",
+          "publishedAt": "2026-12-23",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "TapTap",
+          "title": "19.2d版本更新公告",
+          "url": "https://www.taptap.cn/moment/885107342218104714",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
-          "status": "未发现"
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
         },
         {
           "platform": "抖音",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -200,7 +123,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -208,7 +131,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -216,7 +139,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         },
         {
@@ -224,25 +147,110 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-23T10:31:10+08:00",
+          "foundAt": "2026-12-25T10:35:27+08:00",
           "status": "未发现"
         }
       ],
       "offlineActions": [
         {
-          "title": "萌物大乱斗联动展",
-          "city": "上海",
-          "venue": "徐汇区鑫耀·光环Live东区B1中庭",
-          "startAt": "2026-12-18",
-          "endAt": "2026-12-23",
-          "status": "已核验",
-          "source": "https://www.miyoushe.com/bh3/article/80182214"
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
         }
       ],
-      "hotSearchCheckedAt": "2026-12-23T10:31:10+08:00",
+      "hotSearchCheckedAt": "2026-12-25T10:35:27+08:00",
+      "hotSearches": []
+    },
+    {
+      "game": "燕云十六声",
+      "heat": "中",
+      "event": "12月24日发布周年冲刺帖，更新展示姑苏泽、杨紫琼参与塑造的黑云都统军及袁和平合作武学。12月25日进入周年版本；杨紫琼首领预计1月登场，并非首日实装。官帖与官网前瞻互证，TapTap原帖可见千级浏览，未核到榜单。可借鉴：名人合作绑定后续玩法，不止停留在肖像。",
+      "source": "https://www.taptap.cn/moment/885336630456487146",
+      "officialPosts": [
+        {
+          "platform": "TapTap",
+          "title": "明日共赴周年之约！奥斯卡影后杨紫琼执剑破界",
+          "url": "https://www.taptap.cn/moment/885336630456487146",
+          "publishedAt": "2026-12-24",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "官网",
+          "title": "破界福利前瞻",
+          "url": "https://www.yysls.cn/news/official/20261220/37780_1323411.html",
+          "publishedAt": "2026-12-20",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "微博",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "抖音",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "视频号/直播平台",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-25T10:35:27+08:00",
+          "status": "未发现"
+        }
+      ],
+      "offlineActions": [
+        {
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
+        }
+      ],
+      "hotSearchCheckedAt": "2026-12-25T10:35:27+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "12月23日节点：英雄联盟K/DA上海百联ZX快闪按此前计划开幕，场地方预告包含金铲铲之战「离子火花」周边，不等同于金铲铲独立活动。12月25日逆水寒虚拟演唱会；12月29日王者S46正式服。逆水寒、金铲铲、三国杀未核实窗口内独立新增。三平台未取得合格热榜排名证据。",
-  "action": "记录K甲免费票和付费票能否吸引不同观众；核对双游联动现场投票与版本上线后的UGC；区分商场共售、官方联动和榜单热度。"
+  "trend": "同档武侠大作分别以组队共演、周年新地图和名人武学吸引回流。王者荣耀、三国杀移动版公开检索未核实24小时内可收录新品；不等同于渠道没有更新。微博及小红书未取得可读榜单，抖音榜页无可读排名。",
+  "action": "追踪演唱会首场与回放的玩家产出；分别记录金铲铲折扣与12月28日巅峰赛；区分燕云周年首日实际开放内容和1月预告。"
 }
