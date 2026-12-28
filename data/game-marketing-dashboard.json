@@ -1,97 +1,28 @@
 {
-  "date": "2026-12-26",
-  "updatedAt": "2026-12-26T22:58:14+08:00",
-  "headline": "逆水寒演唱会首演；王昭君梦江南发布PV，金铲铲全民赛与三国杀返场接力",
+  "date": "2026-12-28",
+  "updatedAt": "2026-12-28T10:30:59+08:00",
+  "headline": "王者S46正式服细则公布；金铲铲转发玩家投稿，燕云红楼梦联动首章开启",
   "items": [
-    {
-      "game": "逆水寒手游",
-      "heat": "中",
-      "event": "虚拟演唱会从预告进入首演：12月25日15时开场，当天已有抖音玩家演出片段；新华社陪看为此前官宣的线上合作。面向现有玩家和国风受众。可借鉴：用共演、合照和多场次延长传播。",
-      "source": "https://post.smzdm.com/p/aqrr8lwp/",
-      "officialPosts": [
-        {
-          "platform": "TapTap",
-          "title": "演唱会节目单（此前发布）",
-          "url": "https://www.taptap.cn/moment/881504559007009713",
-          "publishedAt": "2026-12-12",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "微博",
-          "title": "演唱会节目单（此前发布）",
-          "url": "https://sina.cn/news/detail/5375091275732257.html",
-          "publishedAt": "2026-12-12",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "抖音",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "小红书",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "B站",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "微信公众号",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "视频号/直播平台",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        }
-      ],
-      "offlineActions": [
-        {
-          "title": "未发现经核验的线下动作",
-          "city": "",
-          "venue": "",
-          "startAt": "",
-          "endAt": "",
-          "status": "未发现",
-          "source": ""
-        }
-      ],
-      "hotSearchCheckedAt": "2026-12-26T22:58:14+08:00",
-      "hotSearches": []
-    },
     {
       "game": "王者荣耀",
       "heat": "中",
-      "event": "12月25日官宣王昭君无双皮肤「梦江南」，释出皮肤PV和林俊杰演绎的特别版《江南》MV。面向王者玩家与歌迷；有媒体及社区扩散，未验证实时榜单。此次是内容发布，不等于皮肤已可获取。可借鉴：用歌手受众熟悉的作品为角色故事引流。",
-      "source": "https://finance.sina.com.cn/tech/roll/2026-12-25/doc-inkfkfyn0828844.shtml",
+      "event": "S46正式服公告补齐赛季结算、更新与新英雄伏鹤信息，12月29日更新后开启。联动动画作为独立宣发信号观察，不把动画发布等同皮肤开售。面向排位与IP受众；官帖和社区预热可见。借鉴：把玩法细则和情绪向物料分开。",
+      "source": "https://www.taptap.cn/moment/886382893016811271",
       "officialPosts": [
+        {
+          "platform": "TapTap",
+          "title": "S46正式服版本更新公告（上）",
+          "url": "https://www.taptap.cn/moment/886382893016811271",
+          "publishedAt": "2026-12-27",
+          "foundAt": "2026-12-28T10:30:59+08:00",
+          "status": "已核验"
+        },
         {
           "platform": "微博",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -99,7 +30,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -107,7 +38,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -115,7 +46,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -123,15 +54,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "TapTap",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -139,7 +62,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         }
       ],
@@ -150,41 +73,33 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "status": "未发现",
-          "source": ""
+          "source": "",
+          "status": "未发现"
         }
       ],
-      "hotSearchCheckedAt": "2026-12-26T22:58:14+08:00",
+      "hotSearchCheckedAt": "2026-12-28T10:30:59+08:00",
       "hotSearches": []
     },
     {
       "game": "金铲铲之战",
       "heat": "低",
-      "event": "12月25日19:55官方微博新增全民巅峰赛奖励预热，打一局可领限定小小英雄；12月28日游戏内开赛，成绩关联全国公开赛晋级。面向普通弈士和竞技玩家，暂见官方传播。可借鉴：首局奖励与晋级资格分层。",
-      "source": "https://weibo.com/ttarticle/p/show?id=2309405379363272523837",
+      "event": "12月27日官号连续转发玩家投稿，并发布新版时间卡片推荐第四期。UGC转发与规则教学同时维持赛季讨论，未取得扩散增量。竞技节点为12月28日12时全民巅峰赛。借鉴：让玩家片段和官方攻略承担不同任务。",
+      "source": "https://www.sina.cn/media/7504806444",
       "officialPosts": [
         {
           "platform": "微博",
-          "title": "19.2d公告与赛事规则（此前发布）",
-          "url": "https://weibo.com/ttarticle/p/show?id=2309405379363272523837",
-          "publishedAt": "2026-12-23",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "TapTap",
-          "title": "19.2d版本更新公告（此前发布）",
-          "url": "https://www.taptap.cn/moment/885107342218104714",
+          "title": "",
+          "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "已核验"
+          "foundAt": "2026-12-28T10:30:59+08:00",
+          "status": "未发现"
         },
         {
           "platform": "抖音",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -192,7 +107,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -200,7 +115,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -208,7 +123,15 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "TapTap",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -216,7 +139,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         }
       ],
@@ -227,33 +150,41 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "status": "未发现",
-          "source": ""
+          "source": "",
+          "status": "未发现"
         }
       ],
-      "hotSearchCheckedAt": "2026-12-26T22:58:14+08:00",
+      "hotSearchCheckedAt": "2026-12-28T10:30:59+08:00",
       "hotSearches": []
     },
     {
-      "game": "三国杀手游",
-      "heat": "低",
-      "event": "12月25日17:30官号发布势·小乔限时返场及超级星期五活动消息，面向现有和回流玩家；暂仅核对到官方账号动态，原帖短链无法访问。可借鉴：用固定周更栏目搭配明确的返场主题。",
-      "source": "https://www.sina.cn/media/5648010668",
+      "game": "燕云十六声",
+      "heat": "中",
+      "event": "12月27日按官宣计划开启87版《红楼梦》联动首章，含奇遇、主题活动和联动外观。面向武侠玩家和经典剧集受众；官帖与行业报道互证，未核实榜单名次。借鉴：用可玩剧情承接经典IP，而非只上架外观。",
+      "source": "https://news.17173.com/content/12242026/144249760.shtml",
       "officialPosts": [
+        {
+          "platform": "TapTap",
+          "title": "周年版本与红楼梦联动日程（此前发布）",
+          "url": "https://www.taptap.cn/moment/885336630456487146",
+          "publishedAt": "2026-12-24",
+          "foundAt": "2026-12-28T10:30:59+08:00",
+          "status": "已核验"
+        },
         {
           "platform": "微博",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "不可访问"
+          "foundAt": "2026-12-28T10:30:59+08:00",
+          "status": "未发现"
         },
         {
           "platform": "抖音",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -261,7 +192,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -269,7 +200,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -277,15 +208,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "TapTap",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         },
         {
@@ -293,7 +216,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-26T22:58:14+08:00",
+          "foundAt": "2026-12-28T10:30:59+08:00",
           "status": "未发现"
         }
       ],
@@ -304,14 +227,14 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "status": "未发现",
-          "source": ""
+          "source": "",
+          "status": "未发现"
         }
       ],
-      "hotSearchCheckedAt": "2026-12-26T22:58:14+08:00",
+      "hotSearchCheckedAt": "2026-12-28T10:30:59+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "年底音乐内容分成两条路线：逆水寒做游戏内共演，王者用经典歌曲与角色PV跨圈。微博和小红书未取得可读公开榜，抖音榜无可读排名；无合格热榜证据。",
-  "action": "追踪演唱会玩家投稿；区分梦江南PV传播与皮肤转化；12月28日观察金铲铲首局参与和晋级。"
+  "trend": "官宣分工：王者以版本细则承接赛季预热，金铲铲用玩家片段维持讨论，燕云将经典剧集改编为可体验内容。逆水寒和三国杀手游未核实窗口内符合标准的新增；微博、抖音和小红书均未取得可核排名。",
+  "action": "记录巅峰赛开赛反馈；分开比较王者版本更新与联动内容传播；追踪燕云联动剧情的玩家参与。"
 }
