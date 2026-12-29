@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-28",
-  "updatedAt": "2026-12-28T10:30:59+08:00",
-  "headline": "王者S46正式服细则公布；金铲铲转发玩家投稿，燕云红楼梦联动首章开启",
+  "date": "2026-12-29",
+  "updatedAt": "2026-12-29T10:33:53+08:00",
+  "headline": "王者喜灰联动公布四款皮肤；金铲铲全民巅峰赛开赛、刘浩存预热元旦新品",
   "items": [
     {
       "game": "王者荣耀",
-      "heat": "中",
-      "event": "S46正式服公告补齐赛季结算、更新与新英雄伏鹤信息，12月29日更新后开启。联动动画作为独立宣发信号观察，不把动画发布等同皮肤开售。面向排位与IP受众；官帖和社区预热可见。借鉴：把玩法细则和情绪向物料分开。",
-      "source": "https://www.taptap.cn/moment/886382893016811271",
+      "heat": "高",
+      "event": "喜羊羊与灰太狼联动公开动画、四款皮肤与不同获取路径。孙权皮肤官帖的公开引用可见千级转评，另有抖音玩家对比视频；这是传播信号，不是热榜。面向老玩家与动画观众，可用免费战令保留低门槛入口。",
+      "source": "https://www.thepaper.cn/newsDetail_forward_34802026",
       "officialPosts": [
         {
-          "platform": "TapTap",
-          "title": "S46正式服版本更新公告（上）",
-          "url": "https://www.taptap.cn/moment/886382893016811271",
-          "publishedAt": "2026-12-27",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "platform": "虎扑",
+          "title": "嫦娥·美羊羊皮肤爆料",
+          "url": "https://m.hupu.com/bbs/644982733.html",
+          "publishedAt": "2026-12-28T12:00:00+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "已核验"
         },
         {
@@ -22,7 +22,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -30,7 +30,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -38,7 +38,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -46,7 +46,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -54,7 +54,15 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "TapTap",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -62,7 +70,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         }
       ],
@@ -73,25 +81,102 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "source": "",
+          "status": "未发现",
+          "source": ""
+        }
+      ],
+      "hotSearchCheckedAt": "2026-12-29T10:33:53+08:00",
+      "hotSearches": []
+    },
+    {
+      "game": "金铲铲之战",
+      "heat": "中",
+      "event": "全民巅峰赛进入12月28日首日赛程，每日限参加五场，排名关联全国公开赛晋级。面向常规玩家和竞技玩家；微博与TapTap公告互证赛制，未核实首日参与量。可借鉴：用参与奖励吸引首局，再用晋级名额鼓励持续参赛。",
+      "source": "https://www.taptap.cn/moment/885107342218104714",
+      "officialPosts": [
+        {
+          "platform": "TapTap",
+          "title": "19.2d更新公告（赛程）",
+          "url": "https://www.taptap.cn/moment/885107342218104714",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "微博",
+          "title": "19.2d更新公告（赛程）",
+          "url": "https://weibo.com/ttarticle/p/show?id=2309405379363272523837",
+          "publishedAt": "2026-12-23",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "已核验"
+        },
+        {
+          "platform": "抖音",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "小红书",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "B站",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "微信公众号",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
+          "status": "未发现"
+        },
+        {
+          "platform": "视频号/直播平台",
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         }
       ],
-      "hotSearchCheckedAt": "2026-12-28T10:30:59+08:00",
+      "offlineActions": [
+        {
+          "title": "未发现经核验的线下动作",
+          "city": "",
+          "venue": "",
+          "startAt": "",
+          "endAt": "",
+          "status": "未发现",
+          "source": ""
+        }
+      ],
+      "hotSearchCheckedAt": "2026-12-29T10:33:53+08:00",
       "hotSearches": []
     },
     {
       "game": "金铲铲之战",
       "heat": "低",
-      "event": "12月27日官号连续转发玩家投稿，并发布新版时间卡片推荐第四期。UGC转发与规则教学同时维持赛季讨论，未取得扩散增量。竞技节点为12月28日12时全民巅峰赛。借鉴：让玩家片段和官方攻略承担不同任务。",
-      "source": "https://www.sina.cn/media/7504806444",
+      "event": "12月28日12:15官号发布品牌大使刘浩存与不朽娑娜主题预热视频，系列预告元旦登场。面向国风外观玩家和艺人粉丝；已在官号动态核对，未定位单帖直链或独立扩散量。可借鉴：以角色乐器串联品牌大使与商品主题。",
+      "source": "https://www.sina.cn/news/detail/5375361869153327.html",
       "officialPosts": [
         {
           "platform": "微博",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -99,7 +184,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -107,7 +192,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -115,7 +200,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -123,7 +208,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -131,7 +216,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         },
         {
@@ -139,7 +224,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
+          "foundAt": "2026-12-29T10:33:53+08:00",
           "status": "未发现"
         }
       ],
@@ -150,91 +235,14 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "source": "",
-          "status": "未发现"
+          "status": "未发现",
+          "source": ""
         }
       ],
-      "hotSearchCheckedAt": "2026-12-28T10:30:59+08:00",
-      "hotSearches": []
-    },
-    {
-      "game": "燕云十六声",
-      "heat": "中",
-      "event": "12月27日按官宣计划开启87版《红楼梦》联动首章，含奇遇、主题活动和联动外观。面向武侠玩家和经典剧集受众；官帖与行业报道互证，未核实榜单名次。借鉴：用可玩剧情承接经典IP，而非只上架外观。",
-      "source": "https://news.17173.com/content/12242026/144249760.shtml",
-      "officialPosts": [
-        {
-          "platform": "TapTap",
-          "title": "周年版本与红楼梦联动日程（此前发布）",
-          "url": "https://www.taptap.cn/moment/885336630456487146",
-          "publishedAt": "2026-12-24",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "微博",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "抖音",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "小红书",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "B站",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "微信公众号",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "视频号/直播平台",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-28T10:30:59+08:00",
-          "status": "未发现"
-        }
-      ],
-      "offlineActions": [
-        {
-          "title": "未发现经核验的线下动作",
-          "city": "",
-          "venue": "",
-          "startAt": "",
-          "endAt": "",
-          "source": "",
-          "status": "未发现"
-        }
-      ],
-      "hotSearchCheckedAt": "2026-12-28T10:30:59+08:00",
+      "hotSearchCheckedAt": "2026-12-29T10:33:53+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "官宣分工：王者以版本细则承接赛季预热，金铲铲用玩家片段维持讨论，燕云将经典剧集改编为可体验内容。逆水寒和三国杀手游未核实窗口内符合标准的新增；微博、抖音和小红书均未取得可核排名。",
-  "action": "记录巅峰赛开赛反馈；分开比较王者版本更新与联动内容传播；追踪燕云联动剧情的玩家参与。"
+  "trend": "年末档同时使用童年IP、明星国风外观与全民赛。未核实逆水寒或三国杀手游新增且可独立入表的事件。微博、抖音、小红书未取得可核排名。",
+  "action": "区分喜灰免费与付费获取讨论；核对全民赛事首日参与；跟踪元旦明星预热向商品关注度的转化。"
 }
