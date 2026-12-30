@@ -1,121 +1,36 @@
 {
-  "date": "2026-12-29",
-  "updatedAt": "2026-12-29T10:33:53+08:00",
-  "headline": "王者喜灰联动公布四款皮肤；金铲铲全民巅峰赛开赛、刘浩存预热元旦新品",
+  "date": "2026-12-30",
+  "updatedAt": "2026-12-30T10:38:31+08:00",
+  "headline": "王者S46上线后发起合影征集，农团子慢直播开启预约",
   "items": [
     {
       "game": "王者荣耀",
-      "heat": "高",
-      "event": "喜羊羊与灰太狼联动公开动画、四款皮肤与不同获取路径。孙权皮肤官帖的公开引用可见千级转评，另有抖音玩家对比视频；这是传播信号，不是热榜。面向老玩家与动画观众，可用免费战令保留低门槛入口。",
-      "source": "https://www.thepaper.cn/newsDetail_forward_34802026",
-      "officialPosts": [
-        {
-          "platform": "虎扑",
-          "title": "嫦娥·美羊羊皮肤爆料",
-          "url": "https://m.hupu.com/bbs/644982733.html",
-          "publishedAt": "2026-12-28T12:00:00+08:00",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "已核验"
-        },
-        {
-          "platform": "微博",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "抖音",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "小红书",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "B站",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "微信公众号",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "TapTap",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        },
-        {
-          "platform": "视频号/直播平台",
-          "title": "",
-          "url": "",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "未发现"
-        }
-      ],
-      "offlineActions": [
-        {
-          "title": "未发现经核验的线下动作",
-          "city": "",
-          "venue": "",
-          "startAt": "",
-          "endAt": "",
-          "status": "未发现",
-          "source": ""
-        }
-      ],
-      "hotSearchCheckedAt": "2026-12-29T10:33:53+08:00",
-      "hotSearches": []
-    },
-    {
-      "game": "金铲铲之战",
       "heat": "中",
-      "event": "全民巅峰赛进入12月28日首日赛程，每日限参加五场，排名关联全国公开赛晋级。面向常规玩家和竞技玩家；微博与TapTap公告互证赛制，未核实首日参与量。可借鉴：用参与奖励吸引首局，再用晋级名额鼓励持续参赛。",
-      "source": "https://www.taptap.cn/moment/885107342218104714",
+      "event": "S46从预热进入正式服上线阶段。12月29日官号追加小队合影征集与抽奖，公开动态可见千级评论，但抽奖互动不等于自然扩散。目标为回流玩家和组队用户；可借鉴：在版本日给玩家一个可以直接投稿的题目。",
+      "source": "https://www.taptap.cn/moment/886382893016811271",
       "officialPosts": [
         {
           "platform": "TapTap",
-          "title": "19.2d更新公告（赛程）",
-          "url": "https://www.taptap.cn/moment/885107342218104714",
-          "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "title": "S46版本公告（此前发布）",
+          "url": "https://www.taptap.cn/moment/886382893016811271",
+          "publishedAt": "2026-12-27",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "已核验"
         },
         {
           "platform": "微博",
-          "title": "19.2d更新公告（赛程）",
-          "url": "https://weibo.com/ttarticle/p/show?id=2309405379363272523837",
-          "publishedAt": "2026-12-23",
-          "foundAt": "2026-12-29T10:33:53+08:00",
-          "status": "已核验"
+          "title": "",
+          "url": "",
+          "publishedAt": "",
+          "foundAt": "2026-12-30T10:38:31+08:00",
+          "status": "未发现"
         },
         {
           "platform": "抖音",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -123,7 +38,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -131,7 +46,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -139,7 +54,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -147,7 +62,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         }
       ],
@@ -158,25 +73,25 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "status": "未发现",
-          "source": ""
+          "source": "",
+          "status": "未发现"
         }
       ],
-      "hotSearchCheckedAt": "2026-12-29T10:33:53+08:00",
+      "hotSearchCheckedAt": "2026-12-30T10:38:31+08:00",
       "hotSearches": []
     },
     {
-      "game": "金铲铲之战",
+      "game": "王者荣耀",
       "heat": "低",
-      "event": "12月28日12:15官号发布品牌大使刘浩存与不朽娑娜主题预热视频，系列预告元旦登场。面向国风外观玩家和艺人粉丝；已在官号动态核对，未定位单帖直链或独立扩散量。可借鉴：以角色乐器串联品牌大使与商品主题。",
-      "source": "https://www.sina.cn/news/detail/5375361869153327.html",
+      "event": "12月29日15:01官号开启「王者农团子」慢直播预约。面向农场玩法玩家和轻度内容观众；核到预约，未核到开播数据。可借鉴：用低压力直播与排位更新形成差异。",
+      "source": "https://www.sina.cn/media/5698023579",
       "officialPosts": [
         {
           "platform": "微博",
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -184,7 +99,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -192,7 +107,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -200,7 +115,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -208,7 +123,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -216,7 +131,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         },
         {
@@ -224,7 +139,7 @@
           "title": "",
           "url": "",
           "publishedAt": "",
-          "foundAt": "2026-12-29T10:33:53+08:00",
+          "foundAt": "2026-12-30T10:38:31+08:00",
           "status": "未发现"
         }
       ],
@@ -235,14 +150,14 @@
           "venue": "",
           "startAt": "",
           "endAt": "",
-          "status": "未发现",
-          "source": ""
+          "source": "",
+          "status": "未发现"
         }
       ],
-      "hotSearchCheckedAt": "2026-12-29T10:33:53+08:00",
+      "hotSearchCheckedAt": "2026-12-30T10:38:31+08:00",
       "hotSearches": []
     }
   ],
-  "trend": "年末档同时使用童年IP、明星国风外观与全民赛。未核实逆水寒或三国杀手游新增且可独立入表的事件。微博、抖音、小红书未取得可核排名。",
-  "action": "区分喜灰免费与付费获取讨论；核对全民赛事首日参与；跟踪元旦明星预热向商品关注度的转化。"
+  "trend": "本轮逆水寒、金铲铲、三国杀手游未核到足以独立入表的新增营销动作。12月30日逆水寒陪看场为既有日程，非新官宣。三平台均未取得可核热榜排名。",
+  "action": "区分抽奖互动与自然投稿；比较慢直播预约与到场；观察逆水寒陪看场相较首演的新增内容。"
 }
